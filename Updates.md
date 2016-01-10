@@ -1,3 +1,16 @@
+2016-01-10 Project structure and test mode
+------------------------------------------
+
+I started today trowing together some code. Since here it has been rainy and cloudy in the last couple of days I started out by implementing a 'test mode' where I can feed the system a video file and test out the shift evaluation.
+
+My objective in the short term is to implement the core algorithm which will evaluate the amount of shift between two images, and check how much time my laptop takes to run it. So I'll have an idea of the framerate it can achieve.
+
+Thinking about framerate, I suspect it won't be really crucial to have it very high. Considering that the webcam spews out images at 15 fps minimum, I fear that the amount of shift between two consequent images will be under the pixel, so it will go unnoticed. Anyway I think that knowing where is the ceiling of the system in term of performance it's a good thing. You know, maybe someone out there is planning to use my system with a 25 MP camera as tracking device.
+
+Meanwhile I'm removing a bit of rust from my C++ skills, and playing a bit with CMake. Nice tool indeed.
+
+
+
 2016-01-09 First bumps
 ----------------------
 
