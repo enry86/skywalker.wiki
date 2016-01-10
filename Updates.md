@@ -1,3 +1,20 @@
+2016-01-10 Updates
+------------------
+
+Wow it seems to work! Running the system on my test video, which by the way is a clip of Saturn I recorded some years ago, it correctly tracks the movements of the object around the frame.
+And the processing time is around 0.006 s. I call it a win for now.
+
+I'm relying on the implementation of phase correlation (https://en.wikipedia.org/wiki/Phase_correlation) offered by OpenCv, and it seems to work just fine.
+
+I go through a bit of preprocessing of the image to get better accuracy. Nothing fancy, just convert the image in B/W (binary) to get rid of noise in the dark areas of the frame (which I expect to cover around 90% of the image. Hey, it's night after all). At the moment I put there a nice and round constant to act as a threshold for the conversion, later on maybe I'll come up with something smarter.
+
+I was thinking to add a gaussian filter before the B/W conversion, to smooth things out since I was fearing that due to the hard threshold some shapes in the image could change sensibly between two frames. But turns out that this is not the case. Saturn in the clip is a quite large and dim object, but once the threshold is set on a reasonable value OpenCV deals with it just fine.
+
+I created a different branch (_dev_) where I'll be going on developing and testing out ideas, features will be merged into _master_ as soon as they begin to work somewhat consistently.
+
+Ok, now I'll be off for some days due to some real-life matters I need to attend, so all will be quiet in the near future. Bye.
+
+
 2016-01-10 Project structure and test mode
 ------------------------------------------
 
