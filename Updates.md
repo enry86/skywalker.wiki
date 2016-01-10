@@ -8,7 +8,9 @@ I'm relying on the implementation of phase correlation (https://en.wikipedia.org
 
 I go through a bit of preprocessing of the image to get better accuracy. Nothing fancy, just convert the image in B/W (binary) to get rid of noise in the dark areas of the frame (which I expect to cover around 90% of the image. Hey, it's night after all). At the moment I put there a nice and round constant to act as a threshold for the conversion, later on maybe I'll come up with something smarter.
 
-I was thinking to add a gaussian filter before the B/W conversion, to smooth things out since I was fearing that due to the hard threshold some shapes in the image could change sensibly between two frames. But turns out that this is not the case. Saturn in the clip is a quite large and dim object, but once the threshold is set on a reasonable value OpenCV deals with it just fine.
+I was thinking to add a Gaussian filter before the B/W conversion, to smooth things out since I was fearing that due to the hard threshold some shapes in the image could change sensibly between two frames. But turns out that this is not the case. Saturn in the clip is a quite large and dim object, but once the threshold is set on a reasonable value OpenCV deals with it just fine.
+
+So I decided I'm going to spare the time of the Gaussian filter to have more time available between incoming frames to communicate with the Arduino. Anyway, keeping what I said earlier as valid, I don't think to be near a critical limit as for framerate. Fingers crossed.
 
 I created a different branch (_dev_) where I'll be going on developing and testing out ideas, features will be merged into _master_ as soon as they begin to work somewhat consistently.
 
