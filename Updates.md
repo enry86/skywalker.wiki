@@ -20,7 +20,7 @@ This means that I'm losing some definition (max 640x480) but the sensor is a CCD
 
 If you are curious here you find some details of the story so far.
 
-The webcam is detected and the kernel loads the correct module (uvcvideo), but softwares like cheese or guvcvideo can't grab images from the devices. All I get is different flavors of a timeout error on the USB connection.
+The webcam is detected and the kernel loads the correct module (uvcvideo), but softwares like cheese or guvcview can't grab images from the device. All I get is different flavors of a timeout error on the USB connection.
 
 I think I got misguided by a couple of posts on the Internet which complained about symptoms like mine. They stated that in kernel 3.16 a bug was corrected in uvcvideo, and all the userspace application using the driver are now broken, since they relied on the very bug to work. WTF. Really I don't buy it.
 
