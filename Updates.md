@@ -1,3 +1,20 @@
+2016-01-14 Star testing
+-----------------------
+
+I'm back, tonight I did some video captures through my designed guide scope, mainly in order to test the webcam in real conditions. I've mixed feelings about it.
+
+A little problem I encountered it was that the adapter for the focuser is quite long and keeps the sensor too far away from focal point of the telescope, so the webcam never going to focus properly.
+Luckily enough, unscrewing the adapter from the webcam body turns out to be a pretty solid solution. The camera body is a bit slimmer than the focuser, but the locking screws can still keep everything in place quite firmly.
+
+Due to the fact that I was pointing the scope through the window I had a very narrow portion of the sky available to look for targets. 
+I tried with some stars around the Orion Nebula, but they didn't show up in the camera field. So I tried with Rigel, everything went fine and I managed to capture some minutes of footage.
+
+But Rigel is a very bright star (Mag. 0.13), I need to do some other test and see what is the limit for the camera. I hope it can pick up signal from stars with magnitude around 2, so I'll have plenty of targets in every region of the sky.
+
+The footage collected today will come useful for a feature I think I'm going to add to the system, which is a calibration phase to be run before starting the real tracking. I want to track a star for 10/20s with the motor turned off. This will provide the system with enough data to deduce the direction of the star movement across the camera sensor due to Earth rotation.
+
+With this information should be easier tell apart declination shift due to poor polar alignment from R.A. error caused by the motor spinning at the wrong speed.
+
 2016-01-10 Updates
 ------------------
 
