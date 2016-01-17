@@ -1,3 +1,23 @@
+2016-01-18 Master merged
+------------------------
+
+Yay! Merged! I thought I almost done for now with the Computer-vision part of the system, at least for what I can do for now.
+In the last couple of days I cleaned up a little bit the code, and used the videos recorded last time to come up with a seemly working calibration feature for the system.
+
+It effectively detects the direction of movement of the image and rotates the subsequent frames accordingly, in order to have the declination movement aligned with the x axis of the image.
+
+I added even a simple mechanism to start/stop the tracking, the idea is to let the motor spin at its default speed when not tracking.
+
+I'm not completely satisfied with my code at the moment, it's quite cluttered in the main loop which captures the images from the source, but I think I'll clean it up later on, since I expect a major rewrite, when I'll start testing it for real :)
+
+Now the path leads to tackling the communication with Arduino and the motor. So I'm going to come up with some ideas on how to manage the throttling of the motor.
+I think it's not enough to keep the relative speed of the tracked object to zero, because it will eventually accumulate errors without trying to recover from them.
+
+In the sense that if the friction slips for a little while the system will try to torture a little bit the motor to recover the lost speed, and then ease when the speeds match. But the error will not be recovered.
+
+I need to come up with a way to keep the distance between the starting position of the object and its current location as close as possible to 0, trying to avoid to end up in an endless "spring effect". But only direct experience will tell.
+
+
 2016-01-14 Star testing
 -----------------------
 
