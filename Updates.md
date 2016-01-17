@@ -1,8 +1,8 @@
 2016-01-18 Master merged
 ------------------------
 
-Yay! Merged! I thought I almost done for now with the Computer-vision part of the system, at least for what I can do for now.
-In the last couple of days I cleaned up a little bit the code, and used the videos recorded last time to come up with a seemly working calibration feature for the system.
+Yay! Merged! I thought I almost done for now with the Computer-vision part of the system, at least for what I can do for now, and so I decided to merge it into the master branch.
+In the last couple of days I cleaned up the code a little bit, and used the videos recorded last time to come up with a seemly working calibration feature for the system.
 
 It effectively detects the direction of movement of the image and rotates the subsequent frames accordingly, in order to have the declination movement aligned with the x axis of the image.
 
