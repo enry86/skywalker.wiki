@@ -1,3 +1,15 @@
+2016-01-24 They talk
+--------------------
+
+Quick update! They talk! I put together a small Arduino program and coded a little C++ library to manage the serial connection to the Arduino controller, and they seem to talk quite nicely.
+Nothing fancy, after all it's just writing on the right file, so no rocket science here.
+Anyway through the Arduino and an Adafruit motor shield I can actually control the speed of the motor from my C++ program.
+So the news is that the minimum requirements for the project to work, at least software side, it's there.
+Now I can start doing some real test, using the real mount and start trying to track some stars.
+I decided that for this phase, where i need to come up with a decent algorithm to modulate the motor speed, I'm going to use the main telescope as guide scope. 
+In this way I don't need to modify the mount to host the guide telescope for the time being, instead the telescope will correct itself in a pretty useless manner. Actually not entirely useless, since it may come useful to have the main scope auto-correcting itself when photographing the moon and planets.
+For this reason I decided to add an option which permits to store all the frames captured while tracking.
+
 2016-01-18 Master merged
 ------------------------
 
